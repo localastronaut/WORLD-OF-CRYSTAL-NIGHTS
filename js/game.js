@@ -1,8 +1,8 @@
 /* =============================================================
-   CRYSTAL NIGHTS — game.js
+   CRYSTAL CLUB — game.js
    Top-down RPG engine.  5 maps · 4 NPCs · Crystal collection
    · Finale at Crystal Shop.
-   Author: World of Crystal Nights (2026)
+   Author: World of Crystal Club (2026)
 ============================================================= */
 'use strict';
 
@@ -335,7 +335,7 @@ const WORLD = {
       { type:'trigger', id:'t_hills',      x:15*TS+16, y:1*TS+8,  label:'THE HILLS', toMap:'hills', toX:15*TS+16, toY:17*TS+16, requires:'rosa' },
       { type:'trigger', id:'t_underground',x:28*TS+8, y:11*TS+16,label:'UNDERGROUND',toMap:'underground', toX:5*TS+16, toY:5*TS+16 },
       // ── Signs
-      { type:'sign', id:'s_shop',  x:4*TS, y:2*TS+4, text:['CRYSTAL NIGHTS', 'EST. 2019'] },
+      { type:'sign', id:'s_shop',  x:4*TS, y:2*TS+4, text:['CRYSTAL CLUB', 'EST. 2019'] },
     ],
   },
 
@@ -448,7 +448,7 @@ const WORLD = {
       // Trigger: exit
       { type:'trigger', id:'t_back_city2', x:10*TS+8, y:13*TS+16, label:'MAIN STREET', toMap:'city', toX:10*TS, toY:8*TS },
       // Signs
-      { type:'sign', id:'s_shop',  x:8*TS,    y:2*TS+4, text:['CRYSTAL NIGHTS', 'THE SHOP'] },
+      { type:'sign', id:'s_shop',  x:8*TS,    y:2*TS+4, text:['CRYSTAL CLUB', 'THE SHOP'] },
       { type:'sign', id:'s_left',  x:3*TS,    y:3*TS+4, text:['RARE SPECIMENS'] },
       { type:'sign', id:'s_right', x:14*TS,   y:3*TS+4, text:['THE ARCHIVE'] },
     ],
@@ -1570,7 +1570,7 @@ function drawNeonSigns(map, cx, cy, cw, ch) {
   // Map-specific neon sign configs
   const configs = {
     city: [
-      { text: 'CRYSTAL NIGHTS', x: 5 * TS, y: 2 * TS + 4, color: '#b060ff', size: 11 },
+      { text: 'CRYSTAL CLUB', x: 5 * TS, y: 2 * TS + 4, color: '#b060ff', size: 11 },
     ],
     hills: [
       { text: 'HILLSIDE STUDIO', x: 14 * TS, y: 2 * TS + 4, color: '#00c8ff', size: 10 },
@@ -1582,7 +1582,7 @@ function drawNeonSigns(map, cx, cy, cw, ch) {
       { text: 'LINE 7', x: 11 * TS, y: 3 * TS - 4, color: '#ffc94a', size: 11 },
     ],
     finalshop: [
-      { text: 'CRYSTAL NIGHTS', x: 7 * TS,  y: 2 * TS + 4,  color: '#b060ff', size: 11 },
+      { text: 'CRYSTAL CLUB', x: 7 * TS,  y: 2 * TS + 4,  color: '#b060ff', size: 11 },
       { text: 'RARE SPECIMENS', x: 3 * TS,  y: 3 * TS + 12, color: '#ffc94a', size: 8  },
       { text: 'THE ARCHIVE',    x: 14 * TS, y: 3 * TS + 12, color: '#00c8ff', size: 8  },
     ],

@@ -1,5 +1,5 @@
 /* =============================================================
-   CRYSTAL NIGHTS — player.js
+   CRYSTAL CLUB — player.js
    Cassette player UI + real audio playback.
    Handles: tracklist selection, play/pause/skip,
    spinning reel animation, VU meter animation,
@@ -135,7 +135,7 @@ function prevTrack() {
 function updateTicker() {
   if (!tickerText) return;
   const track = TRACKS[currentTrack];
-  const status = isPlaying ? 'NOW PLAYING' : 'CRYSTAL NIGHTS';
+  const status = isPlaying ? 'NOW PLAYING' : 'CRYSTAL CLUB';
   tickerText.textContent =
     `${status} — ${track.num}. ${track.name}${track.time !== '—' ? ' [' + track.time + ']' : ''} — `;
 }

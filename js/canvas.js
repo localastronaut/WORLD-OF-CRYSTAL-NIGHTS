@@ -1,5 +1,5 @@
 /* =============================================================
-   CRYSTAL NIGHTS — canvas.js
+   CRYSTAL CLUB — canvas.js
    Animated skyline canvas for the ROOF room.
    Features: stars, moon, procedural buildings, lit windows,
    neon rooftop signs, rain, wet ground reflection,

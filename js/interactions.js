@@ -1,5 +1,5 @@
 /* =============================================================
-   CRYSTAL NIGHTS — interactions.js
+   CRYSTAL CLUB — interactions.js
    All interactive elements: secrets system, overlays,
    phone ringing, telescope, inspect popups,
    amethyst click counter, toast notifications, HUD updates.
@@ -46,8 +46,8 @@ const INSPECT_DATA = {
     body: 'Professional studio tape machine. This one has been modified for broadcast.\n\n7.5 ips / 15 ips selectable. Full-track mono or half-track stereo.\n\nThe tape on here is warm — the kind of warm that analog gets when it\'s been used a thousand times. Digital doesn\'t know how to do that.'
   },
   'record-cn': {
-    title: 'CRYSTAL NIGHTS — FULL CATALOGUE',
-    body: '// CRYSTAL NIGHTS\n// NOW STREAMING ON SPOTIFY\n// 8 TRACKS\n\nA collection of late-night transmissions from the backroom of a crystal shop.\n\nFM 91.3 — available between 1am and 4am only.'
+    title: 'CRYSTAL CLUB — FULL CATALOGUE',
+    body: '// CRYSTAL CLUB\n// NOW STREAMING ON SPOTIFY\n\nA collection of late-night transmissions from the backroom of a crystal shop.\n\nFM 91.3 — available between 1am and 4am only.'
   },
   'photo-city': {
     title: 'PHOTOGRAPH — DOWNTOWN, 2:18 AM',
@@ -55,10 +55,10 @@ const INSPECT_DATA = {
   },
   'note-freq': {
     title: 'FM 91.3',
-    body: '// BROADCAST FREQUENCY — CRYSTAL NIGHTS RADIO\n// TRANSMISSION HOURS: 1:00 AM — 4:00 AM\n// SIGNAL ORIGIN: CLASSIFIED\n\nDon\'t look for it during the day. It isn\'t there.\n\nSome people hear it from their car. Some from their bedroom. One person said they heard it in an elevator once but we don\'t believe them.'
+    body: '// BROADCAST FREQUENCY — CRYSTAL CLUB RADIO\n// TRANSMISSION HOURS: 1:00 AM — 4:00 AM\n// SIGNAL ORIGIN: CLASSIFIED\n\nDon\'t look for it during the day. It isn\'t there.\n\nSome people hear it from their car. Some from their bedroom. One person said they heard it in an elevator once but we don\'t believe them.'
   },
   'tape-label': {
-    title: 'CASSETTE LABEL — CRYSTAL NIGHTS SIDE A',
+    title: 'CASSETTE LABEL — CRYSTAL CLUB SIDE A',
     body: 'Hand-written label on a TDK SA-90.\n\nSIDE A:\n  01 — Signal Found\n  02 — Hills Above the City\n  03 — Wet Pavement\n  04 — Late Train\n\nThis copy was mixed in this room, on a Tuesday night, while it rained for six hours straight.'
   },
 };
@@ -79,7 +79,7 @@ const SECRET_MESSAGES = [
   // 1: amethyst
   'The crystal pulses three times and goes still. A tone — almost inaudible. The entire shelf shimmers for a moment. Then quiet.',
   // 2: receipt
-  'CRYSTAL NIGHTS SHOP\n1131 MAIN ST.\n—\nDate: unknown\nAmount: —\n\n"34.01°N 118.49°W\nsee you tonight"\n\n[handwritten on the back]',
+  'CRYSTAL CLUB SHOP\n1131 MAIN ST.\n—\nDate: unknown\nAmount: —\n\n"34.01°N 118.49°W\nsee you tonight"\n\n[handwritten on the back]',
   // 3: transmission log
   'TRANSMISSION LOG — FM 91.3\n\n02:18 — SIGNAL ACQUIRED\n02:21 — TAPE LOADED — SIDE A\n02:25 — BROADCAST LIVE\n03:47 — INTERFERENCE (source unknown)\n03:58 — SIGNAL RESTORED\n04:00 — BROADCAST END\n\nNote: "the crystals were louder tonight"\n\n— see you next week',
   // 4: telescope
@@ -540,7 +540,7 @@ if (btnEnterSecret) {
     });
   }
 
-  console.log(`[Crystal Nights] Loaded. Secrets collected: ${collectedSecrets.length}/5`);
+  console.log(`[Crystal Club] Loaded. Secrets collected: ${collectedSecrets.length}/5`);
 })();
 
 /* Public API */

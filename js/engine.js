@@ -1,5 +1,5 @@
 /* =============================================================
-   CRYSTAL NIGHTS — engine.js
+   CRYSTAL CLUB — engine.js
    Room navigation engine.
    Handles: room transitions, HUD updates, ambient text,
    localStorage persistence, room label flashes.
