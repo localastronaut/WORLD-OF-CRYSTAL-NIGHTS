@@ -4,9 +4,19 @@ A small browser game with a soundtrack. You walk through a handful of rooms, col
 
 **[Play it](http://crystalnights.io)**
 
+<img src="docs/demo.gif" width="700" alt="World of Crystal Club being played: the title screen, then walking Main Street collecting crystals">
+
 ## Controls
 
 Arrow keys or WASD to move, `Z` to talk, collect and continue.
+
+## Run it
+
+No build step. Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server
+```
 
 ## What's in here
 
@@ -17,10 +27,8 @@ css/         styles for the rooms and crystals
 EP/          the five tracks the game plays
 ```
 
-No build step. Open `index.html` in a browser, or serve the folder:
-
-```sh
-python3 -m http.server
-```
-
 The music is mine and is not free to reuse.
+
+## License
+
+© 2026 Brandon Nelson. All rights reserved.
