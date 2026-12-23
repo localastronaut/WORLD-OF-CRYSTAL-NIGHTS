@@ -27,8 +27,8 @@ css/         styles for the rooms and crystals
 EP/          the five tracks the game plays
 ```
 
-The music is mine and is not free to reuse.
-
 ## License
 
-© 2026 Brandon Nelson. All rights reserved.
+[MIT](LICENSE). © 2026 Brandon Nelson. Download it, change it, ship your own version.
+
+That covers the code. The five tracks in `EP/` are my music and are not included.
